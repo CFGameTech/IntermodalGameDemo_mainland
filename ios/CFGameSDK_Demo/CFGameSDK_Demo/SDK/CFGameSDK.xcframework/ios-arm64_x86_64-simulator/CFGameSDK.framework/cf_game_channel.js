@@ -198,7 +198,6 @@ var cf_game={
             
         },
         onGameEffectSoundStartPlay(soundId,soundUrl,isLoop){
-            console.log("sdk onGameEffectSoundStartPlay");
             var message = {
                 data:{
                     soundId:soundId,
@@ -210,7 +209,6 @@ var cf_game={
             CFGameLife.onGameEffectSoundStartPlay.postMessage(message);
         },
         onGameEffectSoundStopPlay(soundId){
-            console.log("sdk onGameEffectSoundStopPlay");
             CFGameLife.onGameEffectSoundStopPlay.postMessage(soundId);
         },
         appCallGame(dataStr){
