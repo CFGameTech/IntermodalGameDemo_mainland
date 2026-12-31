@@ -214,7 +214,7 @@ typedef void(^GetGameAudioList)(NSArray * _Nullable audioList);
 
 /**
  * 游戏玩家状态变化
- * @param userId   用户id
+ * @param uid   用户id
  * @param state    状态码
  * @param dataJson 参数
  */
